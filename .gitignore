@@ -1,0 +1,23 @@
+# Archivos compilados de Java
+*.class
+
+# Archivos empaquetados
+*.jar
+*.war
+*.ear
+
+# Logs y archivos temporales
+*.log
+hs_err_pid*
+*~
+*.swp
+
+# Carpetas de IDEs y editores
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+bin/
+out/
